@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="app-title">Batu-Kertas-Gunting | Game Mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="language-selector">
+        <button id="lang-id" data-lang="id" class="lang-btn active">ID</button>
+        <button id="lang-en" data-lang="en" class="lang-btn">EN</button>
+    </div>
+    
+    <div class="container">
+        <h1 data-key="title">Batu-Kertas-Gunting</h1>
+        
+        <div class="score-board">
+            <div class="score-item player-score">
+                <p data-key="player_label">Pemain (Anda)</p>
+                <span id="player-score">0</span>
+            </div>
+            <div class="score-item computer-score">
+                <p data-key="computer_label">Komputer</p>
+                <span id="computer-score">0</span>
+            </div>
+        </div>
+
+        <div class="game-display">
+            <div id="player-visual" class="visual-area">
+                <span id="player-icon" class="icon">?</span>
+            </div>
+            <div id="computer-visual" class="visual-area opponent">
+                <span id="computer-icon" class="icon">?</span>
+            </div>
+        </div>
+        
+        <div id="round-info" class="round-info">
+        </div>
+
+        <div id="result-message" class="result-display initial" data-key="initial_message">
+            Ayo, tentukan pilihanmu!
+        </div>
+
+        <div class="choices-section">
+             <p data-key="choose_prompt">Pilih:</p>
+            <div class="choices">
+                <button data-choice="rock" class="choice-btn rock">🪨</button>
+                <button data-choice="paper" class="choice-btn paper">📄</button>
+                <button data-choice="scissors" class="choice-btn scissors">✂️</button>
+            </div>
+        </div>
+
+        <button id="reset-btn" class="reset-button" data-key="reset_button">Ulangi Permainan</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
